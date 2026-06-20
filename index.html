@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كاميليا ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Tahoma',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ffb6d9,#ffd6eb,#fff0f7);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+.page{
+display:none;
+width:90%;
+max-width:900px;
+background:rgba(255,255,255,0.75);
+backdrop-filter:blur(10px);
+padding:40px;
+border-radius:25px;
+box-shadow:0 0 30px rgba(255,105,180,.4);
+text-align:center;
+animation:fade .8s;
+}
+
+.page.active{
+display:block;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+.title{
+font-size:42px;
+color:#ff1493;
+margin-bottom:30px;
+font-weight:bold;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px #ff69b4;
+}
+to{
+text-shadow:
+0 0 20px #ff1493,
+0 0 40px #ff69b4,
+0 0 60px #ff1493;
+}
+}
+
+.content{
+font-size:24px;
+line-height:2;
+color:#6a0044;
+}
+
+.heart{
+position:fixed;
+top:20px;
+right:20px;
+font-size:45px;
+cursor:pointer;
+animation:pulse 1.2s infinite;
+user-select:none;
+}
+
+@keyframes pulse{
+50%{
+transform:scale(1.25);
+}
+}
+
+.floating{
+position:absolute;
+color:#ff69b4;
+animation:float 10s linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(100vh);
+opacity:0;
+}
+to{
+transform:translateY(-100px);
+opacity:1;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="heart" onclick="nextPage()">❤️</div>
+
+<div id="pages">
+
+<div class="page active">
+<div class="title">كاميليا ✨</div>
+<div class="content">
+يا كاميليا...<br>
+من يوم عرفتك والدنيا صارت ألطف بكتير.<br>
+ضحكتك بتكفي لتغيّر مزاج يوم كامل.
+</div>
+</div>
+
+<div class="page">
+<div class="title">كاميليا ✨</div>
+<div class="content">
+إنتِ مو بس شخص بحياتي...<br>
+إنتِ الراحة اللي بلجألها لما أتعب.<br>
+والأمان اللي بدور عليه بكل مكان.
+</div>
+</div>
+
+<div class="page">
+<div class="title">كاميليا ✨</div>
+<div class="content">
+بحب تفاصيلك الصغيرة...<br>
+كلامك، أسلوبك، وحتى الأشياء اللي يمكن ما بتنتبهي إلها.<br>
+كلها مميزة بالنسبة إلي.
+</div>
+</div>
+
+<div class="page">
+<div class="title">كاميليا ✨</div>
+<div class="content">
+وجودك بحياتي نعمة كبيرة.<br>
+ومهما وصفت ما رح أقدر أوصل قديش أنا مرتاح معك.
+</div>
+</div>
+
+<div class="page">
+<div class="title">كاميليا ✨</div>
+<div class="content">
+كل يوم بحكي معك فيه...<br>
+بحس إني ربحت يوم جديد مليان سعادة.
+</div>
+</div>
+
+<div class="page">
+<div class="title">كاميليا ✨</div>
+<div class="content">
+بحبك بطريقة صعبة تنوصف.<br>
+بس بعرف إنه وجودك صار جزء من سعادتي اليومية.
+</div>
+</div>
+
+<div class="page">
+<div class="title">كاميليا ✨</div>
+<div class="content">
+يا كاميليا يا وردةً بين الزهور<br>
+يا أجمل الأحلام والنور والحضور<br>
+إذا ضحكتي يزهر العمر كله<br>
+ويصير قلبي من فرحته مسرور
+</div>
+</div>
+
+<div class="page">
+<div class="title">كاميليا ✨</div>
+<div class="content">
+عيونك بحر والروح فيه تغرق<br>
+وصوتك لحن بالقلب يسرق<br>
+وإن غبتي لحظة عن ناظري<br>
+كل الشوارع بالشوق تحترق
+</div>
+</div>
+
+<div class="page">
+<div class="title">كاميليا ✨</div>
+<div class="content">
+يا نجمةً بالسما عالية<br>
+يا بسمةً تبقى غالية<br>
+لو خيروني بين الدنيا كلها<br>
+بختار كاميليا الحالية
+</div>
+</div>
+
+<div class="page">
+<div class="title">كاميليا ✨</div>
+<div class="content">
+كل القصايد ما بتكفيكي<br>
+ولا الحروف بتوصف عنيكي<br>
+إنتِ الحكاية الحلوة كلها<br>
+وكل السعادة لما أحاكيكي
+</div>
+</div>
+
+<div class="page">
+<div class="title">كاميليا ✨</div>
+<div class="content">
+يا وردة الشام إذا فاحت<br>
+من عطرها الدنيا ارتاحت<br>
+وإنتِ إذا مرّ اسمك مرة<br>
+كل هموم القلب راحت
+</div>
+</div>
+
+<div class="page">
+<div class="title">كاميليا ✨</div>
+<div class="content">
+آخر صفحة بس مو آخر حب ❤️<br><br>
+كاميليا...<br>
+رح ضل اعتبرك من أجمل الأشخاص اللي دخلوا حياتي.<br>
+وبتمنى تبقي دايمًا سعيدة ومبسوطة.
+</div>
+</div>
+
+</div>
+
+<script>
+let current=0;
+const pages=document.querySelectorAll('.page');
+
+function nextPage(){
+pages[current].classList.remove('active');
+current=(current+1)%pages.length;
+pages[current].classList.add('active');
+}
+
+for(let i=0;i<40;i++){
+let h=document.createElement('div');
+h.className='floating';
+h.innerHTML='❤';
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(15+Math.random()*30)+'px';
+h.style.animationDuration=(6+Math.random()*8)+'s';
+document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
